@@ -1,54 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<meta name="description" content="Build, validate, and deploy Salesforce DX metadata from your terminal or CI pipeline without installing the Salesforce CLI." />
+		<meta
+			name="description"
+			content="Build, validate, and deploy Salesforce DX metadata from your terminal or CI pipeline without installing the Salesforce CLI."
+		/>
 		<script src="../theme.js"></script>
 		<title>Simple SF CLI | Phanidra Mangipudi</title>
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+		<link rel="stylesheet" href="../directory.css" />
 		<link rel="stylesheet" href="../site.css" />
 		<link rel="stylesheet" href="../theme.css" />
 	</head>
 	<body>
-		<nav class="nav">
-			<div class="nav-inner">
-				<a href="../" class="brand"><span class="brand-mark">PM</span>Phanidra Mangipudi</a>
-				<a href="../#tools">← All tools</a>
-				<button class="theme-toggle" type="button" hidden></button>
-			</div>
-		</nav>
-		<main class="section-inner guide">
-			<div class="kicker">npm package</div>
-			<h1>Simple SF CLI</h1>
-			<p class="hero-copy">Build, validate, and deploy Salesforce DX metadata from your terminal or CI pipeline without installing the Salesforce CLI.</p>
-			<div class="hero-actions">
-				<a class="button primary" href="https://www.npmjs.com/package/simple-sf-cli">View on npm</a>
-				<a class="button" href="https://github.com/thephani/SimpleSfCLI">View on GitHub</a>
-			</div>
-			<section class="profile-panel" id="quickstart">
-				<h2>Build a package locally</h2>
-				<p>With Node.js 18 or later and npm installed, open your Salesforce DX project in a Git checkout. Make sure both Git references exist and replace <b>origin/main</b> with your base branch if needed.</p>
-				<code>npx simple-sf-cli package --baseBranch origin/main --targetBranch HEAD</code>
-				<p>This builds a ZIP from committed changes without connecting to Salesforce. The CLI refreshes <b>.simpleSfCli_out</b> and writes <b>deploy.zip</b> in your project.</p>
-				<p>If Git has a default remote branch configured at <b>origin/HEAD</b>, you can also use the shorter dry run.</p>
-				<code>npx simple-sf-cli deploy --dry-run</code>
-			</section>
-			<section class="profile-panel" id="components">
-				<h2>Supported metadata</h2>
-				<p>Package Apex classes and triggers, Lightning web components, custom fields, flows, profiles, and permission sets. Check the <a href="https://github.com/thephani/SimpleSfCLI#features">component list</a> for additional types.</p>
-			</section>
-			<section class="profile-panel" id="options">
-				<h2>Validate against an org</h2>
-				<p>Follow the <a href="https://github.com/thephani/SimpleSfCLI#authentication-setup">authentication guide</a> and confirm the target org first. Validation sends the package to Salesforce for checks without applying changes.</p>
-				<code>npx simple-sf-cli deploy --validateOnly --json</code>
-				<p>See the <a href="https://github.com/thephani/SimpleSfCLI#command-options">command options</a> for test levels, exclusions, and deployment settings.</p>
-			</section>
-			<section class="profile-panel">
-				<h2>CI/CD integration</h2>
-				<p>Fetch both Git references before building a delta package. Use your CI provider’s secrets store for authentication and keep validation separate from deployment.</p>
-				<a href="https://github.com/thephani/SimpleSfCLI#cicd-integration">View pipeline examples on GitHub →</a>
-			</section>
-		</main>
+		<div class="wrap">
+			<header>
+				<a class="brand" href="../">
+					<b>PM</b>
+					Phanidra Mangipudi
+				</a>
+				<div class="links">
+					<a href="https://blog.thephani.com/">Blog ↗</a>
+					<a href="https://github.com/thephani">GitHub ↗</a>
+					<a href="https://www.linkedin.com/in/thephani/">LinkedIn ↗</a>
+					<button class="theme-toggle" type="button" hidden></button>
+				</div>
+			</header>
+			<main class="guide">
+				<a class="back" href="../#tools">← All tools</a>
+				<div class="intro">
+					<div class="tool-name">
+						<span class="icon" style="--color: #2762ef">
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 6 6 6-6 6m8 0h6"></path></svg>
+						</span>
+						<h1>Simple SF CLI</h1>
+					</div>
+					<p class="summary">
+						Build, validate, and deploy Salesforce DX metadata from your terminal or CI pipeline without installing the
+						Salesforce CLI.
+					</p>
+					<div class="actions">
+						<a class="primary" href="https://www.npmjs.com/package/simple-sf-cli">View on npm</a>
+						<a href="https://github.com/thephani/SimpleSfCLI">View on GitHub</a>
+					</div>
+				</div>
+				<section id="quickstart">
+					<h2>Build a package locally</h2>
+					<div>
+						<p>
+							With Node.js 18 or later and npm installed, open your Salesforce DX project in a Git checkout. Make sure
+							both Git references exist and replace
+							<b>origin/main</b>
+							with your base branch if needed.
+						</p>
+						<code>npx simple-sf-cli package --baseBranch origin/main --targetBranch HEAD</code>
+						<p>
+							This builds a ZIP from committed changes without connecting to Salesforce. The CLI refreshes
+							<b>.simpleSfCli_out</b>
+							and writes
+							<b>deploy.zip</b>
+							in your project.
+						</p>
+						<p>
+							If Git has a default remote branch configured at
+							<b>origin/HEAD</b>
+							, you can also use the shorter dry run.
+						</p>
+						<code>npx simple-sf-cli deploy --dry-run</code>
+					</div>
+				</section>
+				<section id="components">
+					<h2>Supported metadata</h2>
+					<div>
+						<p>
+							Package Apex classes and triggers, Lightning web components, custom fields, flows, profiles, and
+							permission sets. Check the
+							<a href="https://github.com/thephani/SimpleSfCLI#features">component list</a>
+							for additional types.
+						</p>
+					</div>
+				</section>
+				<section id="options">
+					<h2>Validate against an org</h2>
+					<div>
+						<p>
+							Follow the
+							<a href="https://github.com/thephani/SimpleSfCLI#authentication-setup">authentication guide</a>
+							and confirm the target org first. Validation sends the package to Salesforce for checks without applying
+							changes.
+						</p>
+						<code>npx simple-sf-cli deploy --validateOnly --json</code>
+						<p>
+							See the
+							<a href="https://github.com/thephani/SimpleSfCLI#command-options">command options</a>
+							for test levels, exclusions, and deployment settings.
+						</p>
+					</div>
+				</section>
+				<section>
+					<h2>CI/CD integration</h2>
+					<div>
+						<p>
+							Fetch both Git references before building a delta package. Use your CI provider’s secrets store for
+							authentication and keep validation separate from deployment.
+						</p>
+						<a href="https://github.com/thephani/SimpleSfCLI#cicd-integration">View pipeline examples on GitHub →</a>
+					</div>
+				</section>
+			</main>
+		</div>
 	</body>
 </html>

@@ -3,22 +3,14 @@
 }
 [data-theme="dark"] body {
 	--ink: #eef3ff;
-	--ink-soft: #c7d2e2;
 	--muted: #abb9cf;
 	--line: #303b4d;
 	--accent: #91b5ff;
 	--surface: #192231;
-	--dark: #0a101a;
 	background: #101722;
 }
 [data-theme="dark"] .brand b {
 	color: #101722;
-}
-[data-theme="dark"] .nav {
-	background: #101722f5;
-}
-[data-theme="dark"] .kicker {
-	color: var(--accent);
 }
 .theme-toggle:not([hidden]) {
 	display: grid;
@@ -34,7 +26,7 @@
 }
 .theme-toggle:hover,
 .theme-toggle:focus-visible {
-	color: var(--accent, var(--blue));
+	color: var(--accent);
 	border-color: currentColor;
 }
 .theme-toggle svg {
@@ -48,11 +40,8 @@
 [data-theme="light"] .sun {
 	display: none;
 }
-.nav-inner .brand {
-	margin-right: auto;
-}
 @media (max-width: 680px) {
-	.nav-inner, header {
+	header {
 		position: relative;
 	}
 	.theme-toggle {
