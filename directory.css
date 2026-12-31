@@ -101,13 +101,6 @@ footer h2 {
 		Menlo,
 		monospace;
 	letter-spacing: 0.105em;
-	text-transform: uppercase;
-}
-#tools {
-	text-transform: none;
-}
-.list h2,
-footer h2 {
 	padding-bottom: 13px;
 	border-bottom: 1px solid var(--line);
 }
