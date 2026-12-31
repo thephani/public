@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Choose a Salesforce org for each Git worktree and deploy selected metadata directly from Orca."
+		/>
+		<script src="../theme.js"></script>
+		<title>Salesforce Deploy for Orca | Phanidra Mangipudi</title>
+		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+		<link rel="stylesheet" href="../directory.css" />
+		<link rel="stylesheet" href="../site.css" />
+		<link rel="stylesheet" href="../theme.css" />
+	</head>
+	<body>
+		<div class="wrap">
+			<header>
+				<a class="brand" href="../">
+					<b>PM</b>
+					Phanidra Mangipudi
+				</a>
+				<div class="links">
+					<a href="https://blog.thephani.com/">Blog ↗</a>
+					<a href="https://github.com/thephani">GitHub ↗</a>
+					<a href="https://www.linkedin.com/in/thephani/">LinkedIn ↗</a>
+					<button class="theme-toggle" type="button" hidden></button>
+				</div>
+			</header>
+			<main class="guide">
+				<a class="back" href="../#tools">← All tools</a>
+				<div class="intro">
+					<div class="tool-name">
+						<span class="icon" style="--color: #087e83">
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"></path></svg
+						></span>
+						<h1>Salesforce Deploy for Orca</h1>
+					</div>
+					<p class="summary">
+						Choose a Salesforce org for each Git worktree and deploy selected metadata directly from Orca.
+					</p>
+					<div class="actions">
+						<a class="primary" href="#install">Installation steps ↓</a>
+						<a href="https://github.com/thephani/sf-orca-deploy">View on GitHub</a>
+					</div>
+				</div>
+				<section id="install">
+					<h2>Install the plugin</h2>
+					<div>
+						<p>
+							Open a Salesforce DX repository containing <b>sfdx-project.json</b>. Install the
+							<a href="https://developer.salesforce.com/tools/salesforcecli">Salesforce CLI</a> and sign in to at least
+							one org.
+						</p>
+						<p>Install the plugin from <b>Settings → Plugins</b> in Orca or run this command in your terminal.</p>
+						<code>orca plugin install thephani/sf-orca-deploy</code>
+					</div>
+				</section>
+				<section>
+					<h2>Choose the target org</h2>
+					<div>
+						<p>
+							Click the <b>SF</b> entry in Orca’s status bar to select an authenticated org. Check the org name and
+							environment badge whenever you switch worktrees.
+						</p>
+						<p>
+							New worktrees inherit the parent repository’s target org by default. Turn off <b>autoInheritOrg</b> in
+							plugin settings to choose each target yourself.
+						</p>
+					</div>
+				</section>
+				<section>
+					<h2>Select metadata</h2>
+					<div>
+						<p><b>Changed</b> shows uncommitted edits in the active worktree.</p>
+						<p><b>Branch</b> shows committed changes relative to the base branch.</p>
+						<p><b>Custom</b> lets you specify a metadata path and select an Apex test level.</p>
+					</div>
+				</section>
+				<section>
+					<h2>Check before deploying</h2>
+					<div>
+						<p>
+							Open a file’s menu and choose <b>Dry run file</b> to validate it. If validation fails, click a component
+							error in the deployment log to open the file in Orca.
+						</p>
+						<p>
+							Review the selected files and target org before deploying. With the default settings, you’ll need to
+							confirm deployments to orgs other than sandboxes and scratch orgs.
+						</p>
+						<a href="https://github.com/thephani/sf-orca-deploy#settings">View plugin settings →</a>
+					</div>
+				</section>
+			</main>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Create custom fields and update field-level security across profiles and permission sets in VS Code. Review the changes in Git before deploying."
+		/>
+		<script src="../theme.js"></script>
+		<title>SF FLS Manager | Phanidra Mangipudi</title>
+		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+		<link rel="stylesheet" href="../directory.css" />
+		<link rel="stylesheet" href="../site.css" />
+		<link rel="stylesheet" href="../theme.css" />
+	</head>
+	<body>
+		<div class="wrap">
+			<header>
+				<a class="brand" href="../">
+					<b>PM</b>
+					Phanidra Mangipudi
+				</a>
+				<div class="links">
+					<a href="https://blog.thephani.com/">Blog ↗</a>
+					<a href="https://github.com/thephani">GitHub ↗</a>
+					<a href="https://www.linkedin.com/in/thephani/">LinkedIn ↗</a>
+					<button class="theme-toggle" type="button" hidden></button>
+				</div>
+			</header>
+			<main class="guide">
+				<a class="back" href="../#tools">← All tools</a>
+				<div class="intro">
+					<div class="tool-name">
+						<span class="icon" style="--color: #7844c4">
+							<svg viewBox="0 0 24 24" aria-hidden="true">
+								<path d="M12 2 4 5v6q0 6 8 11 8-5 8-11V5zM8 12l3 3 5-6"></path></svg
+						></span>
+						<h1>SF FLS Manager</h1>
+					</div>
+					<p class="summary">
+						Create custom fields and update field-level security across profiles and permission sets in VS Code. Review
+						the changes in Git before deploying.
+					</p>
+					<div class="actions">
+						<a class="primary" href="https://marketplace.visualstudio.com/items?itemName=thephani.sf-fls-manager"
+							>Open VS Code Marketplace</a
+						>
+						<a href="https://github.com/thephani/SF-FLS-Manager">View on GitHub</a>
+					</div>
+				</div>
+				<section>
+					<h2>Get started</h2>
+					<div>
+						<p>
+							Install the extension in VS Code 1.85 or later. Open a Salesforce DX project with metadata under
+							<b>force-app/main/default</b>. In a multi-root workspace, the extension uses the first folder.
+						</p>
+						<p>Open the Command Palette and run this command.</p>
+						<code>Salesforce: Open FLS Commit Manager</code>
+						<a href="https://github.com/thephani/SF-FLS-Manager#demo">Watch the 37-second demo →</a>
+					</div>
+				</section>
+				<section>
+					<h2>Update field access</h2>
+					<div>
+						<p>Suppose your sales team needs edit access to an existing customer tier field.</p>
+						<ol>
+							<li>Select <b>Add Field</b> and enter the field’s API name, such as <b>Account.Customer_Tier__c</b>.</li>
+							<li>Choose <b>EDIT</b> to grant read and edit access. Leave <b>CREATE</b> off for existing fields.</li>
+							<li>
+								Under <b>Targets</b>, choose the sales profiles and permission sets. Review <b>Selected Targets</b>.
+							</li>
+							<li>Select <b>Apply FLS Changes</b> and inspect the XML changes in Source Control.</li>
+						</ol>
+					</div>
+				</section>
+				<section>
+					<h2>Create a field</h2>
+					<div>
+						<p>
+							Turn on <b>CREATE</b>, choose an existing object folder, and enter the field label, type, and settings.
+							Leave all targets unchecked to create the field without changing permissions.
+						</p>
+					</div>
+				</section>
+				<section>
+					<h2>Share the rules</h2>
+					<div>
+						<p>
+							Save field rules and target selections in <b>.fls.config.json</b> to reuse them across your team. The
+							extension edits local files. Commit and deploy through your usual release process.
+						</p>
+						<a href="https://github.com/thephani/SF-FLS-Manager/blob/main/docs/user-guide.md"
+							>Read the full user guide →</a
+						>
+					</div>
+				</section>
+			</main>
+		</div>
+	</body>
+</html>

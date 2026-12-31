@@ -75,6 +75,14 @@ p {
 section {
 	padding: 54px 0;
 }
+h1 .name,
+.stack {
+	color: #087669;
+}
+[data-theme="dark"] h1 .name,
+[data-theme="dark"] .stack {
+	color: #56ddc5;
+}
 .stack {
 	width: 22%;
 	margin-right: 3%;
