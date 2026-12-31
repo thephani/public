@@ -1,60 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<meta name="description" content="Use short commands to open Salesforce Setup pages for objects, profiles, permission sets, flows, and more." />
+		<meta
+			name="description"
+			content="Use short commands to open Salesforce Setup pages for objects, profiles, permission sets, flows, and more."
+		/>
 		<script src="../theme.js"></script>
 		<title>Salesforce Quick Navigator | Phanidra Mangipudi</title>
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+		<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+		<link rel="stylesheet" href="../directory.css" />
 		<link rel="stylesheet" href="../site.css" />
 		<link rel="stylesheet" href="../theme.css" />
 	</head>
 	<body>
-		<nav class="nav">
-			<div class="nav-inner">
-				<a href="../" class="brand"><span class="brand-mark">PM</span>Phanidra Mangipudi</a>
-				<a href="../#tools">← All tools</a>
-				<button class="theme-toggle" type="button" hidden></button>
-			</div>
-		</nav>
-		<main class="section-inner guide">
-			<div class="kicker">Chrome extension</div>
-			<h1>Salesforce Quick Navigator</h1>
-			<p class="hero-copy">Use short commands to open Salesforce Setup pages for objects, profiles, permission sets, flows, and more.</p>
-			<div class="hero-actions">
-				<a class="button primary" href="https://chromewebstore.google.com/detail/salesforce-quick-navigato/heekjcmlmggmcklmmiiljofcgcpnhlme">Install from Chrome Web Store</a>
-				<a class="button" href="https://github.com/thephani/Salesforce-Quick-Navigator">View on GitHub</a>
-			</div>
-			<section class="profile-panel">
-				<h2>Open the fields on Case</h2>
-				<ol>
-					<li>Sign in to Salesforce in Chrome and open Quick Navigator.</li>
-					<li>Type <b>Objects.</b> and select <b>Case</b> from the suggestions.</li>
-					<li>Choose <b>Fields</b> to open the field list.</li>
-				</ol>
-				<code>Objects.Case.Fields</code>
-			</section>
-			<section class="profile-panel">
-				<h2>Try another shortcut</h2>
-				<p>Follow the pattern <b>Prefix.Record.Action</b>. Substitute names from your org for the examples below.</p>
-				<p>Review the system permissions on a profile.</p>
-				<code>Profiles.System Administrator.SystemPermissions</code>
-				<p>Assign users to a permission set.</p>
-				<code>PermSets.MyPermSet.assign users</code>
-				<p>Open a flow in Flow Builder.</p>
-				<code>Flows.Case Routing.builder</code>
-				<p>Check the default business hours.</p>
-				<code>BusinessHours.Default.view</code>
-			</section>
-			<section class="profile-panel">
-				<h2>Help and updates</h2>
-				<div class="hero-actions">
-					<a href="https://github.com/thephani/Salesforce-Quick-Navigator/blob/main/RELEASE_NOTES.md">Release notes</a>
-					<a href="https://forms.gle/jajNzrZg9kBRnfuo7">Feedback and support</a>
-					<a href="../docs/ExtPrivacy.html">Privacy policy</a>
+		<div class="wrap">
+			<header>
+				<a class="brand" href="../">
+					<b>PM</b>
+					Phanidra Mangipudi
+				</a>
+				<div class="links">
+					<a href="https://blog.thephani.com/">Blog ↗</a>
+					<a href="https://github.com/thephani">GitHub ↗</a>
+					<a href="https://www.linkedin.com/in/thephani/">LinkedIn ↗</a>
+					<button class="theme-toggle" type="button" hidden></button>
 				</div>
-			</section>
-		</main>
+			</header>
+			<main class="guide">
+				<a class="back" href="../#tools">← All tools</a>
+				<div class="intro">
+					<div class="tool-name">
+						<span class="icon" style="--color: #d75222">
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 21 3l-8 18-2-8z"></path></svg>
+						</span>
+						<h1>Salesforce Quick Navigator</h1>
+					</div>
+					<p class="summary">
+						Use short commands to open Salesforce Setup pages for objects, profiles, permission sets, flows, and more.
+					</p>
+					<div class="actions">
+						<a
+							class="primary"
+							href="https://chromewebstore.google.com/detail/salesforce-quick-navigato/heekjcmlmggmcklmmiiljofcgcpnhlme"
+						>
+							Install from Chrome Web Store
+						</a>
+						<a href="https://github.com/thephani/Salesforce-Quick-Navigator">View on GitHub</a>
+					</div>
+				</div>
+				<section>
+					<h2>Open the fields on Case</h2>
+					<div>
+						<ol>
+							<li>Sign in to Salesforce in Chrome and open Quick Navigator.</li>
+							<li>
+								Type
+								<b>Objects.</b>
+								and select
+								<b>Case</b>
+								from the suggestions.
+							</li>
+							<li>
+								Choose
+								<b>Fields</b>
+								to open the field list.
+							</li>
+						</ol>
+						<code>Objects.Case.Fields</code>
+					</div>
+				</section>
+				<section>
+					<h2>Try another shortcut</h2>
+					<div>
+						<p>
+							Follow the pattern
+							<b>Prefix.Record.Action</b>
+							. Substitute names from your org for the examples below.
+						</p>
+						<p>Review the system permissions on a profile.</p>
+						<code>Profiles.System Administrator.SystemPermissions</code>
+						<p>Assign users to a permission set.</p>
+						<code>PermSets.MyPermSet.assign users</code>
+						<p>Open a flow in Flow Builder.</p>
+						<code>Flows.Case Routing.builder</code>
+						<p>Check the default business hours.</p>
+						<code>BusinessHours.Default.view</code>
+					</div>
+				</section>
+				<section>
+					<h2>Help and updates</h2>
+					<div>
+						<div class="actions">
+							<a href="https://github.com/thephani/Salesforce-Quick-Navigator/blob/main/RELEASE_NOTES.md">
+								Release notes
+							</a>
+							<a href="https://forms.gle/jajNzrZg9kBRnfuo7">Feedback and support</a>
+							<a href="../docs/ExtPrivacy.html">Privacy policy</a>
+						</div>
+					</div>
+				</section>
+			</main>
+		</div>
 	</body>
 </html>
